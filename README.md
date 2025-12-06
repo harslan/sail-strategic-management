@@ -2,7 +2,9 @@
 
 > **A faculty perspective on progressive AI integration in a senior-level business course**
 
-This repository contains a blog post documenting Sam Rosen's approach to integrating AI literacy into his Fall 2024 Strategic Management course at Suffolk University's Sawyer Business School. The implementation follows the **SAIL Framework** — a comprehensive approach to preparing students for AI-enabled careers.
+This repository contains a blog post documenting Sam Rosen's approach to integrating AI literacy into his **Fall 2025** Strategic Management course at Suffolk University's Sawyer Business School. The implementation follows the **SAIL Framework** — a comprehensive approach to preparing students for AI-enabled careers.
+
+**Live Site:** [https://harslan.github.io/sail-strategic-management/](https://harslan.github.io/sail-strategic-management/)
 
 ---
 
@@ -16,6 +18,12 @@ Senior business students are already using AI — the question isn't *whether* t
 | **2. Full Potential + Critique** | Leveraging AI capabilities while evaluating for hallucinations | Innovation/Inquiry, Social Intelligence |
 | **3. Leadership Framework** | Designing Human–AI collaboration processes as a strategy manager | Leadership, Immersive Learning |
 
+### Key Innovation: The RA/TA Prompt
+
+Phase 1 uses a **role-limiting prompt** that constrains AI to a Research Assistant / Teaching Assistant role. This approach teaches students that AI can be *shaped and limited* — a professional skill in itself. Students own thesis generation; AI only assists with information gathering.
+
+This "Restricted AI" approach has become the **recommended method** for Phase 1 in the broader [SAIL Critical Thinking Module](https://harslan.github.io/sail-critical-thinking-module/).
+
 ---
 
 ## ⛵ The SAIL Framework
@@ -27,14 +35,26 @@ Senior business students are already using AI — the question isn't *whether* t
 - **I**nnovation / Inquiry — Using AI as a tool for exploration, research, and creative problem-solving
 - **L**eadership — Guiding teams and organizations through AI adoption with wisdom and foresight
 
-The framework was developed by the **SAIL Collaborative** at Suffolk University's Sawyer Business School as part of a broader initiative to integrate AI literacy across business education.
+### Critical Thinking: The Operating System
+
+What makes Sam's implementation work isn't just the SAIL pillars — it's **critical thinking** running beneath them all.
+
+When the student reflected, *"the more I was depending on it, the less I was thinking about the concepts of underlying strategies,"* they were describing **cognitive debt** — the accumulated cost of outsourcing thinking to AI.
+
+Critical thinking is what prevents cognitive debt. It's the discipline of staying engaged even when AI makes disengagement easy. In Sam's course:
+
+- **Phase 1** builds critical thinking capacity through the baseline struggle
+- **Phase 2** practices critical thinking through evaluation and metacognition
+- **Phase 3** applies critical thinking to design principled Human-AI collaboration
+
+For a deeper exploration of how critical thinking functions as SAIL's "operating system," see the [SAIL Critical Thinking Framework](https://harslan.github.io/sail-critical-thinking-framework/).
 
 ---
 
 ## 📂 Repository Contents
 
 ```
-sail-crash-course/
+sail-strategic-management/
 ├── index.html    # Complete blog post (self-contained, no dependencies)
 └── README.md     # This file
 ```
@@ -46,24 +66,14 @@ The `index.html` file is fully self-contained with embedded CSS and uses Google 
 ## 🚀 Quick Start
 
 ### Option 1: GitHub Pages (Recommended)
-
 1. Fork or clone this repository
 2. Go to **Settings → Pages**
 3. Under "Source," select **main branch** and **/ (root)**
 4. Click Save
-5. Your site will be live at `https://[username].github.io/[repo-name]/`
+5. Your site will be live at `https://[username].github.io/sail-strategic-management/`
 
 ### Option 2: Local Preview
-
 Simply open `index.html` in any modern browser — no server required.
-
-### Option 3: Deploy Anywhere
-
-The single HTML file can be hosted on any static hosting service:
-- Netlify (drag & drop)
-- Vercel
-- AWS S3
-- Any web server
 
 ---
 
@@ -83,25 +93,28 @@ The HTML uses CSS custom properties for easy theming. Key variables at the top o
 
 ---
 
+## 🔗 Related SAIL Resources
+
+| Resource | Description |
+|----------|-------------|
+| [SAIL Critical Thinking Module](https://harslan.github.io/sail-critical-thinking-module/) | Portable, credentialed module any faculty can embed in their course |
+| [SAIL Critical Thinking Framework](https://harslan.github.io/sail-critical-thinking-framework/) | Conceptual foundation: Critical thinking as the operating system beneath SAIL |
+| [Sawyer Business School](https://www.suffolk.edu/business) | Suffolk University |
+
+---
+
 ## 👥 Attribution
 
 **Author:** Sam Rosen, Suffolk University  
 **Framework:** SAIL Collaborative, Sawyer Business School  
+**Project Lead:** Hasan Arslan, Chief AI Officer & Associate Professor  
 **Design & Development:** Created with assistance from Claude (Anthropic)
-
----
-
-## 📚 Related Resources
-
-- [SAIL Framework at Suffolk University](https://www.suffolk.edu/business)
-- [Beyond the Hype: AI's Role in Business Education](https://www.aacsb.edu/) — AACSB Insights
-- [Prompt AIChemy Competition](https://www.suffolk.edu/business) — Experiential AI learning
 
 ---
 
 ## 📄 License
 
-This work is shared for educational purposes. Faculty are encouraged to adapt these approaches for their own courses with appropriate attribution.
+MIT License — Faculty are encouraged to adapt these approaches for their own courses.
 
 ---
 
